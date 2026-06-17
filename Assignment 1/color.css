@@ -1,0 +1,52 @@
+h1{
+    color:rgb(71, 6, 6);
+}
+
+h2{
+    color: rgb(228, 139, 57);
+    font-style: italic;
+}
+
+span{
+    background-color: rgb(174, 126, 58);
+    font-weight: bold;
+}
+
+.italic{
+    font-style: italic;
+    text-decoration: underline;
+}
+
+.head{
+    color: rgb(163, 68, 1);
+}
+
+.main{
+    letter-spacing: 5px;
+    color: brown;
+}
+
+li span{
+    background-color: rgb(210, 155, 227);
+}
+
+h3{
+    font-weight: lighter;
+    color: brown;
+}
+
+.box2{
+    font-size: xx-small;
+    color: brown;
+}
+
+.box1{
+    font-style: italic;
+    color: brown;
+}
+
+a{
+    color: brown;
+    background-color: rgb(179, 140, 209);
+    text-decoration: none;
+}

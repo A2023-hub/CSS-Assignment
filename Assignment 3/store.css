@@ -1,0 +1,177 @@
+.main-body {
+    background-color: #EAF4F4;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+}
+
+.main-header {
+    border: 8px solid #2A9D8F;
+    width: 500px;
+    height: 160px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 10px 10px 1px #264653;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5px;
+    text-shadow: 2px 1px 2px #F4A261;
+}
+
+.main-header h2 {
+    text-align: center;
+    color: #264653;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.middle-body {
+    border: 8px solid #2A9D8F;
+    height: 800px;
+}
+
+.address-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+}
+
+.address-container .address {
+    width: 200px;
+    height: 260px;
+    border: 8px solid #2A9D8F;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    text-shadow: 2px 1px 2px #F4A261;
+    padding: 10px;
+    box-shadow: 10px 10px 5px #264653;
+}
+
+.address-container .address h3 {
+    color: #264653;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.address-card {
+    width: 200px;
+    height: 275px;
+    border: 8px solid #2A9D8F;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px #264653;
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+}
+
+.address-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.address-bottom .address {
+    width: 210px;
+    height: 260px;
+    border: 8px solid #2A9D8F;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    text-shadow: 2px 1px 2px #F4A261;
+    padding: 10px;
+    box-shadow: 10px 10px 5px #264653;
+}
+
+.address-bottom .rating {
+    width: 210px;
+    height: 285px;
+    border: 8px solid #2A9D8F;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    text-shadow: 2px 1px 2px #F4A261;
+    box-shadow: 10px 10px 5px #264653;
+}
+
+.input {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input span {
+    text-align: center;
+}
+
+.input input {
+    width: 150px;
+    align-self: center;
+}
+
+.footer {
+    width: 60%;
+    border: 8px solid #264653;
+    margin: 10px auto;
+    background-color: #2A9D8F;
+}
+
+.footer h2 {
+    text-align: center;
+    color: white;
+}
+
+.footer .my-store {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.footer .my-store .fruits {
+    background-color: #F4A261;
+    padding: 0px 20px 20px 20px;
+    font-style: italic;
+    width: 380px;
+}
+
+.footer .my-store .vegetables {
+    background-color: #F4A261;
+    width: 380px;
+    padding: 0px 20px 20px 20px;
+    font-style: italic;
+}
+
+.other-items {
+    background-color: #F4A261;
+    font-style: italic;
+    margin: 0px 15px 50px 15px;
+    padding-bottom: 3px;
+    text-align: center;
+}
+
+.other-items h4 {
+    margin: 10px;
+}
+
+.footer-fix {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top: 550px;
+    left: 460px;
+}
+
+.exciting-offer {
+    background-color: #2A9D8F;
+    width: 500px;
+    display: flex;
+    border: 8px solid #F4A261;
+    box-shadow: 10px 10px 5px #264653;
+    border-radius: 10px;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
