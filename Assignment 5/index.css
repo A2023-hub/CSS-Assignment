@@ -1,0 +1,142 @@
+body{
+    padding-left: 400px;
+    background-color: rgba(114, 234, 154, 0.614);
+    color: black;
+}
+h1{
+    margin-right: 250px;
+    margin-bottom: 150px;
+}
+.a1{
+    height: 100px;
+    width: 100px;
+    background-color: grey;
+    margin-right: 50px;
+    margin-left: 30px;
+    margin-bottom: 50px;
+}
+.li-1{
+    display: flex;
+    flex-direction: row;
+}
+#A1 div{
+    background-color: rgb(51, 166, 208);
+}
+#b1{
+    transform: skewX(20deg);
+    animation-name: transform1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes transform1{
+    0%{
+        transform: skewX(20deg);
+    }
+    50%{
+        transform: skewX(-20deg);
+    }
+    100%{
+        transform: skewX(20deg);
+    }
+}
+
+#A2 div{
+    background-color:rgb(204, 107, 183);
+}
+#b2{
+    transform: skewY(30deg);
+    animation-name: transform;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes transform{
+    0%{
+        transform: skewY(30deg);
+    }
+    50%{
+        transform: skewY(-30deg);
+    }
+    100%{
+        transform: skewY(30deg);
+    }
+}
+
+#A3 div{
+    background-color:rgb(147, 105, 216);
+}
+#b3{
+    transform: rotate(90deg);
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes rotate{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+#b10{
+    background-color: rgb(217, 244, 119);
+    animation-name: scale1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    border: 1px solid rgb(219, 105, 105);
+}
+@keyframes scale1{
+    0%{
+        transform:scaleY(1.0);
+    }
+    50%{
+        transform: scaleY(0.5);
+    }
+    100%{
+        transform: scaleY(1.0);
+    }
+}
+
+#b11{
+    background-color: rgb(66, 162, 141);
+    animation-name: scale2;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    border: 1px solid rgb(130, 51, 227);
+}
+@keyframes scale2{
+    0%{
+        transform:scaleX(1.0);
+    }
+    50%{
+        transform: scaleX(0.5);
+    }
+    100%{
+        transform: scaleX(1.0);
+    }
+}
+
+#b12{
+    background-color: rgb(197, 206, 59);
+    animation-name: rot;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes rot{
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(90deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+a{
+    font-size: 30px;
+    margin-left: 100px;
+    color:black;
+}
